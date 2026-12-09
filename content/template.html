@@ -1,151 +1,75 @@
 <!doctype html>
-<html data-theme="light" lang="en">
+<html lang="en" data-layout="sidebar">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="css/pico.min.css">
     <title>Matheus Gadelha</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <style>
-      .float-right {{
-        float: right;
-        margin-left: 1rem;
-        margin-bottom: 1rem;
-        max-width: 300px;
-      }}
-
-      .float-left {{
-        float: left;
-        block: block;
-        margin-right: 0.75rem;
-        margin-bottom: 0.5rem;
-        max-width: 150px;
-        max-height: 150px;
-      }}
-
-      article {{
-        overflow: hidden;
-        --pico-block-spacing-vertical: 0.6rem;
-        --pico-block-spacing-horizontal: 0.85rem;
-        --pico-typography-spacing-vertical: 0.4rem;
-      }}
-
-      article > *:last-child {{
-        margin-bottom: 0;
-      }}
-
-      .card-body > *:last-child {{
-        margin-bottom: 0;
-      }}
-
-      .card-header {{
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 1rem;
-        flex-shrink: 0;
-      }}
-
-      .card-header .card-links {{
-        white-space: nowrap;
-      }}
-
-      .paper-card,
-      .tech-card {{
-        display: flex;
-        flex-direction: column;
-      }}
-
-      .paper-card .card-body,
-      .tech-card .card-body {{
-        margin-top: auto;
-        margin-bottom: auto;
-        width: 100%;
-        overflow: hidden;
-      }}
-
-      .paper-card {{
-        min-height: 210px;
-      }}
-
-      .tech-grid {{
-        grid-template-columns: 1fr;
-        align-items: stretch;
-      }}
-
-      .tech-grid > .tech-card {{
-        margin-bottom: 0;
-      }}
-
-      @media (min-width: 768px) {{
-        .tech-grid {{
-          grid-template-columns: repeat(2, 1fr);
-        }}
-      }}
-
-      @media (max-width: 768px) {{
-        .float-right {{
-          float: none;
-          display: block;
-          margin: 0 auto 1rem auto;
-          max-width: 100%;
-        }}
-
-        .float-left {{
-          float: none;
-          display: block;
-          margin: 0 auto 1rem auto;
-          max-width: 100%;
-        }}
-      }}
-    </style>
+    <link rel="stylesheet" href="css/homepage-designs.css">
+    <script src="js/homepage-sidebar.js" defer></script>
   </head>
   <body>
+    <div class="site-shell" id="info">
+      <header class="site-header">
+        <div class="identity">
+          <img class="portrait" src="fig/me.jpg" alt="Matheus Gadelha" width="575" height="575">
+          <div class="identity-text">
+            <h1 id="site-title">Matheus Gadelha</h1>
+            <p class="profile-title">Senior Research Scientist <span>Adobe Research</span></p>
+          </div>
+          <nav class="profile-links" aria-label="Profile links" hidden></nav>
+        </div>
+        <nav class="site-nav" aria-label="Sections">
+          <a href="#info">Info</a>
+          <a href="#interns">Mentoring</a>
+          <a href="#techtransfer">Software</a>
+          <a href="#papers">Papers</a>
+          <a href="#service">Service</a>
+          <a href="#experience">Experience</a>
+        </nav>
+      </header>
 
-    <main class="container">
-      <nav>
-        <ul>
-          <li></li>
-        </ul>
-        <ul>
-          <li><a href="#info">Info</a></li>
-          <li><a href="#papers">Papers</a></li>
-          <li><a href="#service">Service</a></li>
-          <li><a href="#interns">Mentoring</a></li>
-          <li><a href="#experience">Experience</a></li>
-        </ul>
-      </nav>
-      <h1 id="info">Matheus Gadelha</h1>
+      <main>
+        <section class="bio" aria-labelledby="site-title">
+          {presentation}
+        </section>
 
-      <img src="fig/me.jpg" alt="Matheus Gadelha" class="float-right">
-      {presentation}
+        <section class="site-section" id="interns" aria-labelledby="interns-heading">
+          <h2 id="interns-heading">Research Interns</h2>
+          <div class="section-body">
+            <p>I have been incredibly fortunate to have worked with amazing students.
+            I keep a list of  all the interns I have mentored/co-mentored below, and I am always happy to talk to students interested in research.
+            Feel free to reach out!</p>
+            <div class="intern-grid">
+              <ul>{interns_column1}</ul>
+              <ul>{interns_column2}</ul>
+              <ul>{interns_column3}</ul>
+            </div>
+          </div>
+        </section>
 
-      <h2 id="interns">Research Interns</h2>
-      I have been incredibly fortunate to have worked with amazing students.
-      I keep a list of  all the interns I have mentored/co-mentored below, and I am always happy to talk to students interested in research.
-      Feel free to reach out!
-      <div class="grid">
-        <div><ul>{interns_column1}</ul></div>
-        <div><ul>{interns_column2}</ul></div>
-        <div><ul>{interns_column3}</ul></div>
-      </div>
+        <section class="site-section" id="techtransfer" aria-labelledby="techtransfer-heading">
+          <h2 id="techtransfer-heading">Software</h2>
+          <div class="section-body">
+            {tt_preamble}
+            <div class="tech-grid">{techtransfers}</div>
+          </div>
+        </section>
 
+        <section class="site-section" id="papers" aria-labelledby="papers-heading">
+          <h2 id="papers-heading">Papers</h2>
+          <div class="paper-grid section-body">{papers}</div>
+        </section>
 
-      <h2 id="techtransfer">Software</h2>
-      {tt_preamble}
-      <div class="grid tech-grid">
-        {techtransfers}
-      </div>
+        <section class="site-section" id="service" aria-labelledby="service-heading">
+          <h2 id="service-heading">Service</h2>
+          <div class="section-body">{service}</div>
+        </section>
 
-      <h2 id="papers">Papers</h2>
-      {papers}
-
-      <h2 id="service">Service</h2>
-      {service}
-
-      <h2 id="experience">Professional Experience</h2>
-      {experience}
-
-    </main>
+        <section class="site-section" id="experience" aria-labelledby="experience-heading">
+          <h2 id="experience-heading">Professional Experience</h2>
+          <div class="experience-list section-body">{experience}</div>
+        </section>
+      </main>
+    </div>
   </body>
 </html>

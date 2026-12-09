@@ -22,6 +22,21 @@ python compile_page.py content/template.html
 
 ---
 
+## Preview the five homepage designs
+
+From the repository root, build the comparison page and serve it locally:
+
+```bash
+python design-preview/build.py
+python -m http.server 8000 --bind 127.0.0.1
+```
+
+Open http://127.0.0.1:8000/design-preview.html and use the top bar to switch among Sidebar, Editorial, Gallery, Index, and Studio. The preview uses the existing compiler and Markdown files. Rerun the preview build after editing the content; it never overwrites `index.html`.
+
+Sidebar is the homepage layout in `content/template.html`. Its intern cards use the existing optional `now at` line. The comparison toolbar is added only to the local preview.
+
+---
+
 ## Repository layout
 
 ```

@@ -1,136 +1,43 @@
 <!doctype html>
-<html data-theme="light" lang="en">
+<html lang="en" data-layout="sidebar">
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link rel="stylesheet" href="css/pico.min.css">
     <title>Matheus Gadelha</title>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-    <style>
-      .float-right {
-        float: right;
-        margin-left: 1rem;
-        margin-bottom: 1rem;
-        max-width: 300px;
-      }
-
-      .float-left {
-        float: left;
-        block: block;
-        margin-right: 0.75rem;
-        margin-bottom: 0.5rem;
-        max-width: 150px;
-        max-height: 150px;
-      }
-
-      article {
-        overflow: hidden;
-        --pico-block-spacing-vertical: 0.6rem;
-        --pico-block-spacing-horizontal: 0.85rem;
-        --pico-typography-spacing-vertical: 0.4rem;
-      }
-
-      article > *:last-child {
-        margin-bottom: 0;
-      }
-
-      .card-body > *:last-child {
-        margin-bottom: 0;
-      }
-
-      .card-header {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 1rem;
-        flex-shrink: 0;
-      }
-
-      .card-header .card-links {
-        white-space: nowrap;
-      }
-
-      .paper-card,
-      .tech-card {
-        display: flex;
-        flex-direction: column;
-      }
-
-      .paper-card .card-body,
-      .tech-card .card-body {
-        margin-top: auto;
-        margin-bottom: auto;
-        width: 100%;
-        overflow: hidden;
-      }
-
-      .paper-card {
-        min-height: 210px;
-      }
-
-      .tech-grid {
-        grid-template-columns: 1fr;
-        align-items: stretch;
-      }
-
-      .tech-grid > .tech-card {
-        margin-bottom: 0;
-      }
-
-      @media (min-width: 768px) {
-        .tech-grid {
-          grid-template-columns: repeat(2, 1fr);
-        }
-      }
-
-      @media (max-width: 768px) {
-        .float-right {
-          float: none;
-          display: block;
-          margin: 0 auto 1rem auto;
-          max-width: 100%;
-        }
-
-        .float-left {
-          float: none;
-          display: block;
-          margin: 0 auto 1rem auto;
-          max-width: 100%;
-        }
-      }
-    </style>
+    <link rel="stylesheet" href="css/homepage-designs.css">
+    <script src="js/homepage-sidebar.js" defer></script>
   </head>
   <body>
+    <div class="site-shell" id="info">
+      <header class="site-header">
+        <div class="identity">
+          <img class="portrait" src="fig/me.jpg" alt="Matheus Gadelha" width="575" height="575">
+          <div class="identity-text">
+            <h1 id="site-title">Matheus Gadelha</h1>
+            <p class="profile-title">Senior Research Scientist <span>Adobe Research</span></p>
+          </div>
+          <nav class="profile-links" aria-label="Profile links" hidden></nav>
+        </div>
+        <nav class="site-nav" aria-label="Sections">
+          <a href="#info">Info</a>
+          <a href="#interns">Mentoring</a>
+          <a href="#techtransfer">Software</a>
+          <a href="#papers">Papers</a>
+          <a href="#service">Service</a>
+          <a href="#experience">Experience</a>
+        </nav>
+      </header>
 
-    <main class="container">
-      <nav>
-        <ul>
-          <li></li>
-        </ul>
-        <ul>
-          <li><a href="#info">Info</a></li>
-          <li><a href="#papers">Papers</a></li>
-          <li><a href="#service">Service</a></li>
-          <li><a href="#interns">Mentoring</a></li>
-          <li><a href="#experience">Experience</a></li>
-        </ul>
-      </nav>
-      <h1 id="info">Matheus Gadelha</h1>
-
-      <img src="fig/me.jpg" alt="Matheus Gadelha" class="float-right">
-      <p>I am currently a Senior Research Scientist at <a href="https://research.adobe.com/">Adobe Research</a>.
-I received my PhD from <a href="https://www.cics.umass.edu/">University of Massachusetts - Amherst</a>
-while being supervised by <a href="https://people.cs.umass.edu/~ruiwang/">Prof. Rui Wang</a> and 
-<a href="http://people.cs.umass.edu/~smaji/">Prof. Subhransu Maji</a>.
-I am interested in Computer Graphics, Vision and their intersections with Machine Learning.
-My work is focused on models and representations of tridimensional data for
-both discriminative and generative models.</p>
-<p>Lately, I have been particularly interested in mechanisms to incorporate 3D capabilities into
-large generative models so we can properly control them and robustly create/understand
-3D data. I am also broadly interested in techniques (not necessarily ML-based) that allow us
-to better manipulate and author 3D content.</p>
-<p><strong>Internships for PhD students:</strong> If you are interested in related areas to the ones I've mentioned above (or anything
-related to my previous research), don't be shy and send me an e-mail with your CV and a short
+      <main>
+        <section class="bio" aria-labelledby="site-title">
+          <p>I design and analyze models and algorithms to enable efficient visual content creation while giving people the control they need to fully express their creative intent.
+My research spans images, video, 3D, and other visual media.</p>
+<p>I am currently a Senior Research Scientist at <a href="https://research.adobe.com/">Adobe Research</a>.
+I received my PhD from the <a href="https://www.cics.umass.edu/">University of Massachusetts Amherst</a>,
+where I was advised by <a href="https://people.cs.umass.edu/~ruiwang/">Prof. Rui Wang</a> and
+<a href="http://people.cs.umass.edu/~smaji/">Prof. Subhransu Maji</a>.</p>
+<p><strong>Internships for PhD students:</strong> If you are interested in these topics or in my earlier work,
+send me an e-mail with your CV and a short
 description of the problems you are interested in working on. We are always looking for talented
 interns to join us at Adobe Research.</p>
 <p><strong>Pro-bono Mentoring:</strong> If you are a student/early-career researcher/enthusiast seeking advice on research projects
@@ -144,36 +51,41 @@ could work on together (or even just to chat about research).</p>
 [<a href="https://www.linkedin.com/in/matheusgadelha/">linkedin</a>]
 [<a href="mailto:matheusabrantesgadelha@gmail.com">email</a>]
 [<a href="https://scholar.google.com/citations?user=VhqmvXsAAAAJ&amp;hl=en">scholar</a>]</p>
+        </section>
 
-      <h2 id="interns">Research Interns</h2>
-      I have been incredibly fortunate to have worked with amazing students.
-      I keep a list of  all the interns I have mentored/co-mentored below, and I am always happy to talk to students interested in research.
-      Feel free to reach out!
-      <div class="grid">
-        <div><ul><li><a href="https://umangi-jain.github.io/">Umangi Jain</a>, University of Toronto</li>
+        <section class="site-section" id="interns" aria-labelledby="interns-heading">
+          <h2 id="interns-heading">Research Interns</h2>
+          <div class="section-body">
+            <p>I have been incredibly fortunate to have worked with amazing students.
+            I keep a list of  all the interns I have mentored/co-mentored below, and I am always happy to talk to students interested in research.
+            Feel free to reach out!</p>
+            <div class="intern-grid">
+              <ul><li><a href="https://umangi-jain.github.io/">Umangi Jain</a>, University of Toronto</li>
 <li><a href="https://rioak.github.io/">Rio Aguina-Kang</a>, UC San Diego<br><small>now at Drafted</small></li>
 <li><a href="https://sonsang.github.io/">Sanghyun Son</a>, University of Maryland<br><small>now at Genesis AI</small></li>
 <li><a href="https://edurnebernal.github.io/">Edurne Bernal-Berdun</a>, Universidad de Zaragoza</li>
 <li><a href="https://lodurality.github.io/">Dima Petrov</a>, UMass Amherst<br><small>now at Foundation AGI</small></li>
-<li><a href="https://marissachanlatte.github.io/">Marissa Ramirez de Chanlatte</a>, UC Berkeley<br><small>now at Playground Global</small></li></ul></div>
-        <div><ul><li><a href="https://bardofcodes.github.io/">Aditya Ganeshan</a>, Brown University</li>
+<li><a href="https://marissachanlatte.github.io/">Marissa Ramirez de Chanlatte</a>, UC Berkeley<br><small>now at Playground Global</small></li></ul>
+              <ul><li><a href="https://bardofcodes.github.io/">Aditya Ganeshan</a>, Brown University</li>
 <li><a href="https://ddecatur.github.io/">Dale Decatur</a>, University of Chicago</li>
 <li><a href="https://karranpandey.github.io/">Karran Pandey</a>, University of Toronto</li>
 <li><a href="https://primecai.github.io/">Shengqu Cai</a>, ETH Zürich<br><small>now at <a href="https://stanford.edu">Stanford University</a></small></li>
-<li><a href="https://ttchengab.github.io/">Ta-Ying Cheng</a>, Oxford<br><small>now at Netflix</small></li></ul></div>
-        <div><ul><li><a href="https://oindrilasaha.github.io/">Oindrila Saha</a>, UMass Amherst<br><small>now at <a href="https://research.adobe.com/">Adobe Research</a></small></li>
+<li><a href="https://ttchengab.github.io/">Ta-Ying Cheng</a>, Oxford<br><small>now at Netflix</small></li></ul>
+              <ul><li><a href="https://oindrilasaha.github.io/">Oindrila Saha</a>, UMass Amherst<br><small>now at <a href="https://research.adobe.com/">Adobe Research</a></small></li>
 <li><a href="https://yccyenchicheng.github.io/">Yen-Chi Cheng</a>, UIUC</li>
 <li><a href="https://amirbarda.github.io/Instant3dit.github.io/">Amir Barda</a>, Tel Aviv University</li>
 <li><a href="https://lmattos.com/">Leticia Mattos</a>, MIT</li>
-<li><a href="https://yunchunchen.github.io/">Yun-Chun Chen</a>, University of Toronto<br><small>now at Adobe Firefly Foundry</small></li></ul></div>
-      </div>
+<li><a href="https://yunchunchen.github.io/">Yun-Chun Chen</a>, University of Toronto<br><small>now at Adobe Firefly Foundry</small></li></ul>
+            </div>
+          </div>
+        </section>
 
-
-      <h2 id="techtransfer">Software</h2>
-      <p><em>*I did not develop these by myself, but the list of collaborators is too big to include here.
+        <section class="site-section" id="techtransfer" aria-labelledby="techtransfer-heading">
+          <h2 id="techtransfer-heading">Software</h2>
+          <div class="section-body">
+            <p><em>*I did not develop these by myself, but the list of collaborators is too big to include here.
 They are the result of a big team effort.</em></p>
-      <div class="grid tech-grid">
-        <article class="tech-card">
+            <div class="tech-grid"><article class="tech-card">
 <header class="card-header"><span class="venue">Adobe Illustrator</span><span class="card-links"> &nbsp;&nbsp;&nbsp; <a href=https://helpx.adobe.com/illustrator/using/create-art-mockups.html><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
 <p><img class='float-left' alt="" src="fig/mockup_thumbnail.gif" /></p>
@@ -203,11 +115,13 @@ and style presets.</p>
 </div>
 </article>
 
+</div>
+          </div>
+        </section>
 
-      </div>
-
-      <h2 id="papers">Papers</h2>
-      <article class="paper-card">
+        <section class="site-section" id="papers" aria-labelledby="papers-heading">
+          <h2 id="papers-heading">Papers</h2>
+          <div class="paper-grid section-body"><article class="paper-card">
 <header class="card-header"><span class="venue">SIGGRAPH Asia 2026</span><span class="card-links"><a href=https://arxiv.org/abs/2604.17623><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://honglin-c.github.io/vips/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
 <p><img class='float-left' alt="" src="fig/vips_bear.gif" /></p>
@@ -621,10 +535,12 @@ and style presets.</p>
 </div>
 </article>
 
+</div>
+        </section>
 
-
-      <h2 id="service">Service</h2>
-      <p>I worked/am working as a reviewer for the following venues:</p>
+        <section class="site-section" id="service" aria-labelledby="service-heading">
+          <h2 id="service-heading">Service</h2>
+          <div class="section-body"><p>I worked/am working as a reviewer for the following venues:</p>
 <ul>
 <li>SIGGRAPH 2023-2025</li>
 <li>CVPR 2018-2024 (<strong>2021 outstanding reviewer</strong>)</li>
@@ -641,10 +557,12 @@ and style presets.</p>
 <ul>
 <li>WACV 2024, 2025</li>
 <li>CVPR 2025, 2026</li>
-</ul>
+</ul></div>
+        </section>
 
-      <h2 id="experience">Professional Experience</h2>
-      <article><p><img class='float-left' alt="" src="fig/adobe_logo.png" />
+        <section class="site-section" id="experience" aria-labelledby="experience-heading">
+          <h2 id="experience-heading">Professional Experience</h2>
+          <div class="experience-list section-body"><article><p><img class='float-left' alt="" src="fig/adobe_logo.png" />
 <strong>Adobe</strong>.</p>
 <p>Research Scientist (Seattle, WA).</p>
 <p><em>June 2021 - Now</em>.</p></article>
@@ -663,8 +581,9 @@ and style presets.</p>
 <article><p><img class='float-left' alt="" src="fig/brasao_ufrn.png" />
 <strong>Federal University at Rio Grande do Norte</strong>. </p>
 <p>Temporary Letcturer - Introduction to Algorithms and Numerical Methods. </p>
-<p><em>June 2014 - June2015 </em>.</p></article>
-
-    </main>
+<p><em>June 2014 - June2015 </em>.</p></article></div>
+        </section>
+      </main>
+    </div>
   </body>
 </html>

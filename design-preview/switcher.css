@@ -1,0 +1,37 @@
+.preview-toolbar {
+  position: sticky;
+  z-index: 5;
+  top: 0;
+  background: #111827;
+  color: #e2e8f0;
+  border-bottom: 1px solid #334155;
+  font: 500 0.84rem/1.4 system-ui, sans-serif;
+  color-scheme: dark;
+}
+.preview-toolbar-inner {
+  max-width: 86rem;
+  margin: auto;
+  padding: 0.45rem clamp(0.65rem, 3vw, 1.75rem);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 1rem;
+}
+.preview-label { color: #b3c0d3; font-size: 0.75rem; font-weight: 650; letter-spacing: 0.07em; text-transform: uppercase; }
+.preview-options { display: flex; flex-wrap: wrap; gap: 0.25rem; }
+.preview-options button {
+  color: inherit;
+  background: transparent;
+  border: 1px solid #43516a;
+  border-radius: 0.4rem;
+  padding: 0.38rem 0.58rem;
+  font: inherit;
+  cursor: pointer;
+}
+.preview-options button:hover { border-color: #8eb4ff; }
+.preview-options button[aria-pressed="true"] { background: #dbeafe; color: #152748; border-color: #dbeafe; }
+.preview-options button:focus-visible { outline: 2px solid #8eb4ff; outline-offset: 2px; }
+.preview-description { color: #c5d0e0; }
+@media (max-width: 67rem) {
+  .preview-description { display: none; }
+}
