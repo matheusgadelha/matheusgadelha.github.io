@@ -57,7 +57,12 @@
 
         <section class="site-section" id="papers" aria-labelledby="papers-heading">
           <h2 id="papers-heading">Papers</h2>
-          <div class="paper-grid section-body">{papers}</div>
+          <div class="section-body">
+            <div class="theme-filter" role="group" aria-label="Filter by research theme" hidden>
+              <span class="theme-filter-status" role="status"></span>
+            </div>
+            <div class="paper-grid" id="paper-list">{papers}</div>
+          </div>
         </section>
 
         <section class="site-section" id="service" aria-labelledby="service-heading">

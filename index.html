@@ -121,12 +121,17 @@ and style presets.</p>
 
         <section class="site-section" id="papers" aria-labelledby="papers-heading">
           <h2 id="papers-heading">Papers</h2>
-          <div class="paper-grid section-body"><article class="paper-card">
+          <div class="section-body">
+            <div class="theme-filter" role="group" aria-label="Filter by research theme" hidden>
+              <span class="theme-filter-status" role="status"></span>
+            </div>
+            <div class="paper-grid" id="paper-list"><article class="paper-card">
 <header class="card-header"><span class="venue">SIGGRAPH Asia 2026</span><span class="card-links"><a href=https://arxiv.org/abs/2604.17623><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://honglin-c.github.io/vips/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt="" src="fig/vips_bear.gif" /></p>
-<p><strong>ViPS: Video-informed Pose Spaces for Auto-Rigged Meshes</strong></p>
+<div class="paper-media"><p><img class='float-left' alt="" src="fig/vips_bear.gif" /></p></div>
+<div class="paper-copy"><p><strong>ViPS: Video-informed Pose Spaces for Auto-Rigged Meshes</strong></p>
 <p><em>Honglin Chen, Karran Pandey, Rundi Wu, <strong>Matheus Gadelha</strong>, Yannick Hold-Geoffroy, Ayush Tewari, Niloy J. Mitra, Changxi Zheng, Paul Guerrero</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>3D Authoring</li><li>Camera &amp; Motion</li></ul></div>
 </div>
 </article>
 
@@ -134,10 +139,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">ECCV 2026</span><span class="card-links"><a href=https://arxiv.org/abs/2608.18215><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://neu-vi.github.io/LumiTokens/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<video class='float-left' autoplay loop muted playsinline><source src="fig/lumitokens_marble_bust.mp4" type="video/mp4"></video>
-
-<p><strong>LumiTokens: 3D Relighting via Token-Space Lighting Transformation</strong></p>
+<div class="paper-media"><video class='float-left' autoplay loop muted playsinline><source src="fig/lumitokens_marble_bust.mp4" type="video/mp4"></video></div>
+<div class="paper-copy"><p><strong>LumiTokens: 3D Relighting via Token-Space Lighting Transformation</strong></p>
 <p><em>Yiwen Chen, <strong>Matheus Gadelha</strong>, Huaizu Jiang</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Rendering &amp; Relighting</li></ul></div>
 </div>
 </article>
 
@@ -145,10 +150,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">ECCV 2026</span><span class="card-links"><a href=https://arxiv.org/abs/2512.09112><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://lvsn.github.io/GimbalDiffusion/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<video class='float-left' autoplay loop muted playsinline><source src="fig/medieval_trans_z_forward_trans.mp4" type="video/mp4"></video>
-
-<p><strong>GimbalDiffusion: Gravity-Aware Camera Control for Video Generation</strong></p>
+<div class="paper-media"><video class='float-left' autoplay loop muted playsinline><source src="fig/medieval_trans_z_forward_trans.mp4" type="video/mp4"></video></div>
+<div class="paper-copy"><p><strong>GimbalDiffusion: Gravity-Aware Camera Control for Video Generation</strong></p>
 <p><em>Frédéric Fortier-Chouinard, Yannick Hold-Geoffroy, Valentin Deschaintre, <strong>Matheus Gadelha</strong>, Jean-François Lalonde</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Video Generation</li><li>Camera &amp; Motion</li></ul></div>
 </div>
 </article>
 
@@ -156,9 +161,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">CVPR 2026</span><span class="card-links"><a href=https://umangi-jain.github.io/material-magic-wand/static/pdfs/paper.pdf><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://umangi-jain.github.io/material-magic-wand/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt="" src="fig/magicwand.png" /></p>
-<p><strong>Material Magic Wand: Material-Aware Grouping of 3D Parts in Untextured Meshes</strong></p>
+<div class="paper-media"><p><img class='float-left' alt="" src="fig/magicwand.png" /></p></div>
+<div class="paper-copy"><p><strong>Material Magic Wand: Material-Aware Grouping of 3D Parts in Untextured Meshes</strong></p>
 <p><em>Umangi Jain, Vladimir Kim, <strong>Matheus Gadelha</strong>, Igor Gilitschenski, Zhiqin Chen</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>3D Authoring</li><li>Structured Geometry</li></ul></div>
 </div>
 </article>
 
@@ -166,9 +172,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">CVPR 2026</span><span class="card-links"><a href=https://arxiv.org/pdf/2512.09201><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://bardofcodes.github.io/superfit/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt="" src="fig/superfit_teaser.png" /></p>
-<p><strong>Residual Primitive Fitting of 3D Shapes with SuperFrusta</strong></p>
+<div class="paper-media"><p><img class='float-left' alt="" src="fig/superfit_teaser.png" /></p></div>
+<div class="paper-copy"><p><strong>Residual Primitive Fitting of 3D Shapes with SuperFrusta</strong></p>
 <p><em>Aditya Ganeshan, <strong>Matheus Gadelha</strong>, Thibault Groueix, Zhiqin Chen, Siddhartha Chaudhuri, Vladimir Kim, Wang Yifan, Daniel Ritchie</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Structured Geometry</li></ul></div>
 </div>
 </article>
 
@@ -176,9 +183,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">CVPR 2026</span><span class="card-links"><a href=https://arxiv.org/abs/2601.14602><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://oindrilasaha.github.io/3DScratchpad/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt="" src="fig/scratchpad.png" /></p>
-<p><strong>3D Space as a Scratchpad for Editable Text-to-Image Generation</strong></p>
+<div class="paper-media"><p><img class='float-left' alt="" src="fig/scratchpad.png" /></p></div>
+<div class="paper-copy"><p><strong>3D Space as a Scratchpad for Editable Text-to-Image Generation</strong></p>
 <p><em>Oindrila Saha, Vojtech Krs, Radomir Mech, Subhransu Maji, <strong>Matheus Gadelha</strong><code>*</code>, Kevin Blackburn-Matzen<code>*</code></em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Image Generation &amp; Editing</li></ul></div>
 </div>
 </article>
 
@@ -186,9 +194,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">CVPR 2026</span><span class="card-links"><a href=https://arxiv.org/abs/2512.06818><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://meshsplatting.github.io/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt="" src="fig/meshsplatting.gif" /></p>
-<p><strong>MeshSplatting: Differentiable Rendering with Opaque Meshes</strong></p>
+<div class="paper-media"><p><img class='float-left' alt="" src="fig/meshsplatting.gif" /></p></div>
+<div class="paper-copy"><p><strong>MeshSplatting: Differentiable Rendering with Opaque Meshes</strong></p>
 <p><em>Jan Held, Sanghyun Son, Renaud Vandeghen, Daniel Rebain, <strong>Matheus Gadelha</strong>, Yi Zhou, Anthony Cioppa, Ming C. Lin, Marc Van Droogenbroeck, Andrea Tagliasacchi</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Rendering &amp; Relighting</li><li>3D Reconstruction</li></ul></div>
 </div>
 </article>
 
@@ -196,9 +205,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">ICLR 2026</span><span class="card-links"><a href=https://arxiv.org/abs/2510.06469/><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://oindrilasaha.github.io/SIGMA-Gen/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt="" src="fig/sigmagen.gif" /></p>
-<p><strong>SIGMA-Gen: Structure and Identity Guided Multi-subject Assembly for Image Generation</strong></p>
+<div class="paper-media"><p><img class='float-left' alt="" src="fig/sigmagen.gif" /></p></div>
+<div class="paper-copy"><p><strong>SIGMA-Gen: Structure and Identity Guided Multi-subject Assembly for Image Generation</strong></p>
 <p><em>Oindrila Saha, Vojtech Krs, Radomir Mech, Subhransu Maji, Kevin Blackburn-Matzen<code>*</code>, <strong>Matheus Gadelha</strong><code>*</code></em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Image Generation &amp; Editing</li></ul></div>
 </div>
 </article>
 
@@ -206,9 +216,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">3DV 2026</span><span class="card-links"><a href=https://arxiv.org/abs/2602.04053><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; </span></header>
 <div class="card-body">
-<p><img class='float-left' alt="" src="fig/stc_teaset.png" /></p>
-<p><strong>Seeing Through Clutter: Structured 3D Scene Reconstruction via Iterative Object Removal</strong></p>
+<div class="paper-media"><p><img class='float-left' alt="" src="fig/stc_teaset.png" /></p></div>
+<div class="paper-copy"><p><strong>Seeing Through Clutter: Structured 3D Scene Reconstruction via Iterative Object Removal</strong></p>
 <p><em>Rio Aguina-Kang, Kevin Blackburn-Matzen, Thibault Groueix, Vladimir Kim, <strong>Matheus Gadelha</strong></em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>3D Reconstruction</li><li>Structured Geometry</li></ul></div>
 </div>
 </article>
 
@@ -216,9 +227,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">ACM DIS 2026</span><span class="card-links"><a href=https://arxiv.org/abs/2512.02263><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; </span></header>
 <div class="card-body">
-<p><img class='float-left' alt="" src="fig/depthscape.jpg" /></p>
-<p><strong>DepthScape: Authoring 2.5D Designs via Depth Estimation, Semantic Understanding, and Geometry Extraction</strong></p>
+<div class="paper-media"><p><img class='float-left' alt="" src="fig/depthscape.jpg" /></p></div>
+<div class="paper-copy"><p><strong>DepthScape: Authoring 2.5D Designs via Depth Estimation, Semantic Understanding, and Geometry Extraction</strong></p>
 <p><em>Xia Su, Cuong Nguyen, <strong>Matheus Gadelha</strong>, Jon E. Froehlich</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>3D Authoring</li></ul></div>
 </div>
 </article>
 
@@ -226,9 +238,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">NeurIPS 2025</span><span class="card-links"><a href=https://arxiv.org/abs/2505.21491><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://uva-computer-vision-lab.github.io/Frame-In-N-Out/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt="" src="fig/innout.gif" /></p>
-<p><strong>Frame In-N-Out: Unbounded Controllable Image-to-Video Generation</strong></p>
+<div class="paper-media"><p><img class='float-left' alt="" src="fig/innout.gif" /></p></div>
+<div class="paper-copy"><p><strong>Frame In-N-Out: Unbounded Controllable Image-to-Video Generation</strong></p>
 <p><em>Boyang Wang, Xuweiyi Chen, <strong>Matheus Gadelha</strong>, Zezhou Cheng</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Video Generation</li><li>Camera &amp; Motion</li></ul></div>
 </div>
 </article>
 
@@ -236,9 +249,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">ICCV 2025</span><span class="card-links"><a href=http://arxiv.org/pdf/2508.21032><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://ddecatur.github.io/hierarchical-diffusion/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt="" src="fig/hierarchical_diffusion.png" /></p>
-<p><strong>Reusing Computation in Text‑to‑Image Diffusion for Efficient Generation of Image Sets</strong></p>
+<div class="paper-media"><p><img class='float-left' alt="" src="fig/hierarchical_diffusion.png" /></p></div>
+<div class="paper-copy"><p><strong>Reusing Computation in Text‑to‑Image Diffusion for Efficient Generation of Image Sets</strong></p>
 <p><em>Dale Decatur, Thibault Groueix, Yifan Wang, Rana Hanocka, Vova Kim, <strong>Matheus Gadelha</strong></em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Image Generation &amp; Editing</li></ul></div>
 </div>
 </article>
 
@@ -246,9 +260,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">ICCV 2025</span><span class="card-links"><a href=https://arxiv.org/pdf/2412.16776><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://sonsang.github.io/dmesh2-project/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt="" src="fig/dmeshpp.png" /></p>
-<p><strong>DMesh++: An Efficient Differentiable Mesh for Complex Shapes</strong></p>
+<div class="paper-media"><p><img class='float-left' alt="" src="fig/dmeshpp.png" /></p></div>
+<div class="paper-copy"><p><strong>DMesh++: An Efficient Differentiable Mesh for Complex Shapes</strong></p>
 <p><em>Sanghyun Son, <strong>Matheus Gadelha</strong>, Yang Zhou, Matthew Fisher, Zexiang Xu, Ming C. Lin, Yi Zhou</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Structured Geometry</li><li>3D Reconstruction</li></ul></div>
 </div>
 </article>
 
@@ -256,9 +271,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">SIGGRAPH 2025</span><span class="card-links"> &nbsp;&nbsp;&nbsp; <a href=https://3dfixup.github.io/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt="" src="fig/teaser_3dfixup.gif" /></p>
-<p><strong>3D-Fixup: Advancing Photo Editing with 3D Priors</strong></p>
+<div class="paper-media"><p><img class='float-left' alt="" src="fig/teaser_3dfixup.gif" /></p></div>
+<div class="paper-copy"><p><strong>3D-Fixup: Advancing Photo Editing with 3D Priors</strong></p>
 <p><em>Yen-Chi Cheng, Krishna Kumar Singh, Jae Shin Yoon, Alex Schwing, Liangyan Gui, <strong>Matheus Gadelha</strong>, Paul Guerrero, Nanxuan Zhao</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Image Generation &amp; Editing</li></ul></div>
 </div>
 </article>
 
@@ -266,9 +282,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">CVPR 2025</span><span class="card-links"><a href=https://arxiv.org/pdf/2501.12910><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://graphics.unizar.es/projects/PreciseCam2024/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt="" src="fig/precisecam.png" /></p>
-<p><strong>PreciseCam: Precise Camera Control for Text-to-Image Generation</strong></p>
+<div class="paper-media"><p><img class='float-left' alt="" src="fig/precisecam.png" /></p></div>
+<div class="paper-copy"><p><strong>PreciseCam: Precise Camera Control for Text-to-Image Generation</strong></p>
 <p><em>Edurne Bernal-Berdun, Ana Serrano, Belen Masia, <strong>Matheus Gadelha</strong>, Yannick Hold-Geoffroy, Xin Sun, Diego Gutierrez</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Image Generation &amp; Editing</li><li>Camera &amp; Motion</li></ul></div>
 </div>
 </article>
 
@@ -276,9 +293,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">CVPR 2025</span><span class="card-links"><a href=https://motionmodes.github.io/resources/MotionModes.pdf><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://motionmodes.github.io/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt="" src="fig/motionmodes.gif" /></p>
-<p><strong>Motion Modes: What Could Happen Next?</strong></p>
+<div class="paper-media"><p><img class='float-left' alt="" src="fig/motionmodes.gif" /></p></div>
+<div class="paper-copy"><p><strong>Motion Modes: What Could Happen Next?</strong></p>
 <p><em>Karran Pandey, <strong>Matheus Gadelha</strong>, Yannick Hold-Geoffroy, Karan Singh, Niloy J. Mitra, Paul Guerrero</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Camera &amp; Motion</li><li>Video Generation</li></ul></div>
 </div>
 </article>
 
@@ -286,9 +304,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">CVPR 2025</span><span class="card-links"><a href=https://arxiv.org/pdf/2412.00518.pdf><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://amirbarda.github.io/Instant3dit.github.io/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt="" src="fig/instant3dit.png" /></p>
-<p><strong>Instant3dit: Multiview Inpainting for Fast Editing of 3D Objects</strong></p>
+<div class="paper-media"><p><img class='float-left' alt="" src="fig/instant3dit.png" /></p></div>
+<div class="paper-copy"><p><strong>Instant3dit: Multiview Inpainting for Fast Editing of 3D Objects</strong></p>
 <p><em>Amir Barda, <strong>Matheus Gadelha</strong>, Vladimir Kim, Noam Aigerman, Amit Haim Bermano, Thibault Groueix</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>3D Authoring</li></ul></div>
 </div>
 </article>
 
@@ -296,9 +315,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">SIGGRAPH Asia 2024</span><span class="card-links"><a href=https://arxiv.org/pdf/2406.01592><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://text-mesh-refinement-project.github.io/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt="" src="fig/mesh_refinement.png" /></p>
-<p><strong>Text-guided Controllable Mesh Refinement for Interactive 3D Modeling</strong></p>
+<div class="paper-media"><p><img class='float-left' alt="" src="fig/mesh_refinement.png" /></p></div>
+<div class="paper-copy"><p><strong>Text-guided Controllable Mesh Refinement for Interactive 3D Modeling</strong></p>
 <p><em>Yun-Chun Chen, Selena Ling, Zhiqin Chen, Vladimir G. Kim, <strong>Matheus Gadelha</strong>, Alec Jacobson</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>3D Authoring</li></ul></div>
 </div>
 </article>
 
@@ -306,9 +326,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">NeurIPS 2024</span><span class="card-links"><a href=https://www.cs.umd.edu/~shh1295/dmesh/full2.pdf><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://sonsang.github.io/dmesh-project/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt="" src="fig/dmesh_teaser.gif" /></p>
-<p><strong>DMesh: A Differentiable Representation for General Meshes</strong></p>
+<div class="paper-media"><p><img class='float-left' alt="" src="fig/dmesh_teaser.gif" /></p></div>
+<div class="paper-copy"><p><strong>DMesh: A Differentiable Representation for General Meshes</strong></p>
 <p><em>Sanghyun Son, <strong>Matheus Gadelha</strong>, Yang Zhou, Zexiang Xu, Ming C. Lin, Yi Zhou</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Structured Geometry</li><li>3D Reconstruction</li></ul></div>
 </div>
 </article>
 
@@ -316,9 +337,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">SIGGRAPH 2024</span><span class="card-links"><a href=https://arxiv.org/abs/2402.16994><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://lodurality.github.io/GEM3D/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="fig/gem3d.gif" /></p>
-<p><strong>GEM3D: Generative Medial Abstractions for 3D Shape Synthesis</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="fig/gem3d.gif" /></p></div>
+<div class="paper-copy"><p><strong>GEM3D: Generative Medial Abstractions for 3D Shape Synthesis</strong></p>
 <p><em>Dmitry Petrov, Pradyumn Goyal, Vikas Thamizharasan, Vova Kim, <strong>Matheus Gadelha</strong>, Melinos Averkiou, Siddhartha Chaudhuri, Evangelos Kalogerakis</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>3D Shape Generation</li><li>Structured Geometry</li></ul></div>
 </div>
 </article>
 
@@ -326,9 +348,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">CVPR 2024</span><span class="card-links"><a href=https://ttchengab.github.io/continuous_3d_words/c3d_words.pdf><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://ttchengab.github.io/continuous_3d_words/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="fig/c3dw.png" /></p>
-<p><strong>Learning Continuous 3D Words for Text-to-Image Generation</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="fig/c3dw.png" /></p></div>
+<div class="paper-copy"><p><strong>Learning Continuous 3D Words for Text-to-Image Generation</strong></p>
 <p><em>Ta-Ying Cheng, <strong>Matheus Gadelha</strong>, Thibault Groueix, Matthew Fisher, Radomir Mech, Andrew Markham, Niki Trigoni</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Image Generation &amp; Editing</li><li>Camera &amp; Motion</li><li>Rendering &amp; Relighting</li></ul></div>
 </div>
 </article>
 
@@ -336,9 +359,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">CVPR 2024</span><span class="card-links"><a href=https://arxiv.org/pdf/2312.02190.pdf><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://diffusionhandles.github.io/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="fig/sunflower-gif.gif" /></p>
-<p><strong>Diffusion Handles: Enabling 3D Edits for Diffusion Models by Lifting Activations to 3D</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="fig/sunflower-gif.gif" /></p></div>
+<div class="paper-copy"><p><strong>Diffusion Handles: Enabling 3D Edits for Diffusion Models by Lifting Activations to 3D</strong></p>
 <p><em>Karran Pandey, Paul Guerrero, <strong>Matheus Gadelha</strong>, Yannick Hold-Geoffroy, Karan Singh, Niloy Mitra</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Image Generation &amp; Editing</li></ul></div>
 </div>
 </article>
 
@@ -346,9 +370,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">CVPR 2024</span><span class="card-links"><a href=https://primecai.github.io/generative_rendering/assets/pdf/low_res.pdf><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://primecai.github.io/generative_rendering/index><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="fig/genren.gif" /></p>
-<p><strong>Generative Rendering: Controllable 4D-Guided Video Generation with 2D Diffusion Models</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="fig/genren.gif" /></p></div>
+<div class="paper-copy"><p><strong>Generative Rendering: Controllable 4D-Guided Video Generation with 2D Diffusion Models</strong></p>
 <p><em>Shengqu Cai, Duygu Ceylan, <strong>Matheus Gadelha</strong>, Chun-Hao Huang, Tuanfeng Y. Wang, Gordon Wetzstein</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Video Generation</li><li>Rendering &amp; Relighting</li></ul></div>
 </div>
 </article>
 
@@ -356,9 +381,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">ICCV 2023</span><span class="card-links"><a href=https://openaccess.thecvf.com/content/ICCV2023/html/Cheng_3DMiner_Discovering_Shapes_from_Large-Scale_Unannotated_Image_Datasets_ICCV_2023_paper.html><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://ttchengab.github.io/3dminerOfficial/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="fig/3dminer.png" /></p>
-<p><strong>3DMiner: Discovering Shapes from Large-Scale Unannotated Image Datasets</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="fig/3dminer.png" /></p></div>
+<div class="paper-copy"><p><strong>3DMiner: Discovering Shapes from Large-Scale Unannotated Image Datasets</strong></p>
 <p><em>Ta-Ying Cheng, <strong>Matheus Gadelha</strong>, Soren Pirk, Thibault Groueix, Radomir Mech, Andrew Markham, Niki Trigoni</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>3D Reconstruction</li></ul></div>
 </div>
 </article>
 
@@ -366,9 +392,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">TVCG</span><span class="card-links"><a href=https://arxiv.org/pdf/2205.13682.pdf><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://lodurality.github.io/ANISE/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="fig/anise.png" /></p>
-<p><strong>ANISE: Assembly-based Neural Implicit Surface rEconstruction</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="fig/anise.png" /></p></div>
+<div class="paper-copy"><p><strong>ANISE: Assembly-based Neural Implicit Surface rEconstruction</strong></p>
 <p><em>Dmitry Petrov, <strong>Matheus Gadelha</strong>, Radomir Mech, Evangelos Kalogerakis</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>3D Reconstruction</li><li>Structured Geometry</li></ul></div>
 </div>
 </article>
 
@@ -376,9 +403,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">ICCV 2023 Workshop</span><span class="card-links"><a href=https://arxiv.org/pdf/2212.06300.pdf><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://people.cs.umass.edu/~zezhoucheng/acci-turn/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="fig/turntables.png" /></p>
-<p><strong>Accidental Turntables: Learning 3D Pose by Watching Objects Turn</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="fig/turntables.png" /></p></div>
+<div class="paper-copy"><p><strong>Accidental Turntables: Learning 3D Pose by Watching Objects Turn</strong></p>
 <p><em>Zezhou Cheng, <strong>Matheus Gadelha</strong>, Subhransu Maji</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Camera &amp; Motion</li></ul></div>
 </div>
 </article>
 
@@ -386,9 +414,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">ECCV 2022 Workshop</span><span class="card-links"><a href=https://arxiv.org/pdf/2207.00182.pdf><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; </span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="fig/recovdetail.png" /></p>
-<p><strong>Recovering Detail in 3D Shapes Using Disparity Maps</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="fig/recovdetail.png" /></p></div>
+<div class="paper-copy"><p><strong>Recovering Detail in 3D Shapes Using Disparity Maps</strong></p>
 <p><em>Marissa Ramirez de Chanlatte, <strong>Matheus Gadelha</strong>, Thibault Groueix, Radomir Mech</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>3D Reconstruction</li></ul></div>
 </div>
 </article>
 
@@ -396,9 +425,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">SGP 2022</span><span class="card-links"><a href=https://arxiv.org/pdf/2112.13942.pdf><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; </span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="fig/surfit.png" /></p>
-<p><strong>PrimFit: Learning to Fit Primitives Improves Few Shot Learning on Point Clouds</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="fig/surfit.png" /></p></div>
+<div class="paper-copy"><p><strong>PrimFit: Learning to Fit Primitives Improves Few Shot Learning on Point Clouds</strong></p>
 <p><em>Gopal Sharma, Bidya Dash, <strong>Matheus Gadelha</strong>, Aruni RoyChowdhury, Marios Loizou, Evangelos Kalogerakis, Liangliang Cao, Erik Learned-Miller, Rui Wang and Subhransu Maji</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Point Cloud Learning</li><li>Structured Geometry</li></ul></div>
 </div>
 </article>
 
@@ -406,9 +436,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">CVPR 2022</span><span class="card-links"><a href=https://openaccess.thecvf.com/content/CVPR2022/papers/Xie_PlanarRecon_Real-Time_3D_Plane_Detection_and_Reconstruction_From_Posed_Monocular_CVPR_2022_paper.pdf><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://neu-vi.github.io/planarrecon/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="fig/planar_recon.png" /></p>
-<p><strong>PlanarRecon: Real-time 3D Plane Detection and Reconstruction from Posed Monocular Videos</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="fig/planar_recon.png" /></p></div>
+<div class="paper-copy"><p><strong>PlanarRecon: Real-time 3D Plane Detection and Reconstruction from Posed Monocular Videos</strong></p>
 <p><em>Yiming Xie, <strong>Matheus Gadelha</strong>, Fengting Yang, Xiaowei Zhou, Huaizu Jiang</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>3D Reconstruction</li><li>Structured Geometry</li></ul></div>
 </div>
 </article>
 
@@ -416,10 +447,11 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">IEEE AIVR 2021</span><span class="card-links"><a href=AIVR_2021___AR_FOV_prediction.pdf><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; </span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="fig/tmm_paper.png" /></p>
-<p><strong>Trace Match &amp; Merge: Long-TermField-Of-View Prediction for AR Applications</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="fig/tmm_paper.png" /></p></div>
+<div class="paper-copy"><p><strong>Trace Match &amp; Merge: Long-TermField-Of-View Prediction for AR Applications</strong></p>
 <p><em>Adam Viola<code>*</code>, Sahil Sharma<code>*</code>,Pankaj Bishnoi<code>*</code>, <strong>Matheus Gadelha</strong>, Stefano Petrangeli, Haoliang Wang, Viswanathan Swaminathan</em></p>
 <p><strong>Best paper candidate at <a href="https://ieee-aivr.cs.nthu.edu.tw/program">IEEE AIVR</a></strong>.</p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Camera &amp; Motion</li></ul></div>
 </div>
 </article>
 
@@ -427,9 +459,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">IJCV 2020</span><span class="card-links"><a href=https://arxiv.org/abs/1906.04910><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; </span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="fig/prgan_journal.png" /></p>
-<p><strong>Inferring 3D Shapes from Image Collections using Adversarial Networks</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="fig/prgan_journal.png" /></p></div>
+<div class="paper-copy"><p><strong>Inferring 3D Shapes from Image Collections using Adversarial Networks</strong></p>
 <p><em><strong>Matheus Gadelha</strong>, Aartika Rai, Rui Wang, Subhransu Maji</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>3D Shape Generation</li><li>3D Reconstruction</li></ul></div>
 </div>
 </article>
 
@@ -437,9 +470,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">ECCV 2020</span><span class="card-links"><a href=https://arxiv.org/pdf/2003.13834.pdf><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=selfsupacd/index.html><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="fig/acd.png" /></p>
-<p><strong>Label-Efficient Learning on Point Clouds using Approximate Convex Decompositions</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="fig/acd.png" /></p></div>
+<div class="paper-copy"><p><strong>Label-Efficient Learning on Point Clouds using Approximate Convex Decompositions</strong></p>
 <p><em><strong>Matheus Gadelha</strong><code>*</code>, Aruni RoyChowdhury<code>*</code>, Gopal Sharma, Evangelos Kalogerakis, Liangliang Cao, Erik Learned-Miller, Rui Wang, Subhransu Maji</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Point Cloud Learning</li><li>Structured Geometry</li></ul></div>
 </div>
 </article>
 
@@ -447,10 +481,11 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">arXiv</span><span class="card-links"><a href=https://arxiv.org/pdf/2004.04242.pdf><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; </span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="fig/dmp_snapshot.png" /></p>
-<p><strong>Deep Manifold Prior</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="fig/dmp_snapshot.png" /></p></div>
+<div class="paper-copy"><p><strong>Deep Manifold Prior</strong></p>
 <p><em><strong>Matheus Gadelha</strong>, Rui Wang, Subhransu Maji</em></p>
 <p><strong>Best poster honorable mention at <a href="http://visual.cs.brown.edu/workshops/necv2019/">NECV</a></strong>.</p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Neural Priors</li><li>3D Reconstruction</li><li>Point Cloud Learning</li></ul></div>
 </div>
 </article>
 
@@ -458,9 +493,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">CVPR 2020</span><span class="card-links"> &nbsp;&nbsp;&nbsp; <a href=shapehandles/index.html><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="shapehandles/fig/snapshot.png" /></p>
-<p><strong>Learning Generative Models of Shape Handles</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="shapehandles/fig/snapshot.png" /></p></div>
+<div class="paper-copy"><p><strong>Learning Generative Models of Shape Handles</strong></p>
 <p><em><strong>Matheus Gadelha</strong>, Giorgio Gori, Duygu Ceylan, Radomir Mech, Nathan Carr, Tamy Boubekeur, Rui Wang, Subhransu Maji</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>3D Shape Generation</li><li>3D Authoring</li><li>Structured Geometry</li></ul></div>
 </div>
 </article>
 
@@ -468,9 +504,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">ICCV 2019</span><span class="card-links"><a href=shaperec/dsp_paper.pdf><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=shaperec/index.html><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="shaperec/fig/abstract.png" /></p>
-<p><strong>Shape Reconstruction with Differentiable Projections and Deep Priors</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="shaperec/fig/abstract.png" /></p></div>
+<div class="paper-copy"><p><strong>Shape Reconstruction with Differentiable Projections and Deep Priors</strong></p>
 <p><em><strong>Matheus Gadelha</strong>, Rui Wang, Subhransu Maji</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>3D Reconstruction</li><li>Neural Priors</li></ul></div>
 </div>
 </article>
 
@@ -478,9 +515,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">CVPR 2019</span><span class="card-links"><a href=https://arxiv.org/abs/1904.07457><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://people.cs.umass.edu/~zezhoucheng/gp-dip/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="fig/bayesdip.png" /></p>
-<p><strong>A Bayesian Perspective on the Deep Image Prior</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="fig/bayesdip.png" /></p></div>
+<div class="paper-copy"><p><strong>A Bayesian Perspective on the Deep Image Prior</strong></p>
 <p><em>Zezhou Cheng, <strong>Matheus Gadelha</strong>, Subhransu Maji, Daniel Sheldon</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Neural Priors</li></ul></div>
 </div>
 </article>
 
@@ -488,10 +526,11 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">ECCV 2018 - 3DRMS Workshop</span><span class="card-links"><a href=https://arxiv.org/abs/1809.02560><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://people.cs.umass.edu/~jcsu/papers/shape_recog/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="fig/3dsc.png" /></p>
-<p><strong>A Deeper Look at 3D Shape Classifiers</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="fig/3dsc.png" /></p></div>
+<div class="paper-copy"><p><strong>A Deeper Look at 3D Shape Classifiers</strong></p>
 <p><em>Jong-Chyi Su, <strong>Matheus Gadelha</strong>, Rui Wang, Subhransu Maji</em></p>
 <p></br></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Point Cloud Learning</li></ul></div>
 </div>
 </article>
 
@@ -499,9 +538,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">ECCV 2018</span><span class="card-links"><a href=https://arxiv.org/abs/1807.03520><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=mrt/index.html><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="mrt/fig/smallabs.png" /></p>
-<p><strong>Multiresolution Tree Networks for Point Cloud Processing</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="mrt/fig/smallabs.png" /></p></div>
+<div class="paper-copy"><p><strong>Multiresolution Tree Networks for Point Cloud Processing</strong></p>
 <p><em><strong>Matheus Gadelha</strong>, Rui Wang, Subhransu Maji</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>Point Cloud Learning</li><li>3D Reconstruction</li></ul></div>
 </div>
 </article>
 
@@ -509,9 +549,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">3DV 2017</span><span class="card-links"><a href=https://arxiv.org/pdf/1612.05872.pdf><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=prgan/index.html><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="prgan/fig/overview.png" /></p>
-<p><strong>Unsupervised 3D Shape Induction from 2D Views of Multiple Objects</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="prgan/fig/overview.png" /></p></div>
+<div class="paper-copy"><p><strong>Unsupervised 3D Shape Induction from 2D Views of Multiple Objects</strong></p>
 <p><em><strong>Matheus Gadelha</strong>, Subhransu Maji, Rui Wang</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>3D Shape Generation</li><li>3D Reconstruction</li></ul></div>
 </div>
 </article>
 
@@ -519,9 +560,10 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">3DV 2017</span><span class="card-links"><a href=https://arxiv.org/abs/1707.06375><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=https://people.cs.umass.edu/~zlun/papers/SketchModeling/><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="fig/sketch.png" /></p>
-<p><strong>3D Shape Reconstruction from Sketches via Multi-view Convolutional Networks</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="fig/sketch.png" /></p></div>
+<div class="paper-copy"><p><strong>3D Shape Reconstruction from Sketches via Multi-view Convolutional Networks</strong></p>
 <p><em>Zhaoliang Lun, <strong>Matheus Gadelha</strong>, Evangelos Kalogerakis, Subhransu Maji, Rui Wang</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>3D Reconstruction</li><li>3D Authoring</li></ul></div>
 </div>
 </article>
 
@@ -529,13 +571,15 @@ and style presets.</p>
 <article class="paper-card">
 <header class="card-header"><span class="venue">BMVC 2017</span><span class="card-links"><a href=https://arxiv.org/abs/1707.06267><i class="fa-solid fa-file-pdf"></i></a> &nbsp;&nbsp;&nbsp; <a href=sppc/index.html><i class="fa-solid fa-globe"></i></a></span></header>
 <div class="card-body">
-<p><img class='float-left' alt=" " src="sppc/fig/airplanes_sorting_new2.png" /></p>
-<p><strong>Shape Generation using Spatially Partitioned Point Clouds</strong></p>
+<div class="paper-media"><p><img class='float-left' alt=" " src="sppc/fig/airplanes_sorting_new2.png" /></p></div>
+<div class="paper-copy"><p><strong>Shape Generation using Spatially Partitioned Point Clouds</strong></p>
 <p><em><strong>Matheus Gadelha</strong>, Subhransu Maji, Rui Wang</em></p>
+<ul class="paper-themes" role="list" aria-label="Research themes"><li>3D Shape Generation</li><li>Point Cloud Learning</li></ul></div>
 </div>
 </article>
 
 </div>
+          </div>
         </section>
 
         <section class="site-section" id="service" aria-labelledby="service-heading">

@@ -47,4 +47,48 @@
     if (pdf || project) link.append(iconLabel(pdf ? 'pdf' : 'project', pdf ? 'PDF' : 'Project page'));
   }
 
+  const filter = document.querySelector('.theme-filter');
+  if (!filter) return;
+  const status = filter.querySelector('.theme-filter-status');
+  const counts = new Map();
+  const papers = [...document.querySelectorAll('#paper-list .paper-card')].map((card) => {
+    const tags = [...card.querySelectorAll('.paper-themes li')];
+    const themes = new Set(tags.map((tag) => tag.textContent));
+    for (const theme of themes) counts.set(theme, (counts.get(theme) || 0) + 1);
+    return { card, tags, themes };
+  });
+  if (!counts.size) return;
+
+  const sorted = [...counts.keys()].sort((a, b) => a.localeCompare(b));
+  const tones = new Map(sorted.map((theme, i) => [theme, String(i % 10)]));
+  for (const { tags } of papers) {
+    for (const tag of tags) tag.dataset.tone = tones.get(tag.textContent);
+  }
+
+  const buttons = new Map();
+  for (const theme of ['', ...sorted]) {
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.setAttribute('aria-controls', 'paper-list');
+    if (theme) button.dataset.tone = tones.get(theme);
+    const label = document.createElement('span');
+    label.textContent = theme || 'All';
+    const count = document.createElement('span');
+    count.className = 'theme-count';
+    count.textContent = theme ? counts.get(theme) : papers.length;
+    button.append(label, ' ', count);
+    button.addEventListener('click', () => selectTheme(theme));
+    buttons.set(theme, button);
+    filter.insertBefore(button, status);
+  }
+
+  function selectTheme(theme) {
+    for (const [name, button] of buttons) button.setAttribute('aria-pressed', name === theme);
+    for (const paper of papers) paper.card.hidden = Boolean(theme) && !paper.themes.has(theme);
+    const count = theme ? counts.get(theme) : papers.length;
+    status.textContent = `Showing ${count} ${count === 1 ? 'paper' : 'papers'}${theme ? ` in ${theme}` : ''}`;
+  }
+
+  selectTheme('');
+  filter.hidden = false;
 })();

@@ -1,6 +1,7 @@
 :::paper
 ![](fig/vips_bear.gif)
 [[[SIGGRAPH Asia 2026]]]
+Themes: 3D Authoring, Camera & Motion
 **ViPS: Video-informed Pose Spaces for Auto-Rigged Meshes**
 
 _Honglin Chen, Karran Pandey, Rundi Wu, **Matheus Gadelha**, Yannick Hold-Geoffroy, Ayush Tewari, Niloy J. Mitra, Changxi Zheng, Paul Guerrero_
@@ -12,6 +13,7 @@ _Honglin Chen, Karran Pandey, Rundi Wu, **Matheus Gadelha**, Yannick Hold-Geoffr
 :::paper
 <video autoplay loop muted playsinline><source src="fig/lumitokens_marble_bust.mp4" type="video/mp4"></video>
 [[[ECCV 2026]]]
+Themes: Rendering & Relighting
 **LumiTokens: 3D Relighting via Token-Space Lighting Transformation**
 
 _Yiwen Chen, **Matheus Gadelha**, Huaizu Jiang_
@@ -23,6 +25,7 @@ _Yiwen Chen, **Matheus Gadelha**, Huaizu Jiang_
 :::paper
 <video autoplay loop muted playsinline><source src="fig/medieval_trans_z_forward_trans.mp4" type="video/mp4"></video>
 [[[ECCV 2026]]]
+Themes: Video Generation, Camera & Motion
 **GimbalDiffusion: Gravity-Aware Camera Control for Video Generation**
 
 _Frédéric Fortier-Chouinard, Yannick Hold-Geoffroy, Valentin Deschaintre, **Matheus Gadelha**, Jean-François Lalonde_
@@ -34,6 +37,7 @@ _Frédéric Fortier-Chouinard, Yannick Hold-Geoffroy, Valentin Deschaintre, **Ma
 :::paper
 ![](fig/magicwand.png)
 [[[CVPR 2026]]]
+Themes: 3D Authoring, Structured Geometry
 **Material Magic Wand: Material-Aware Grouping of 3D Parts in Untextured Meshes**
 
 _Umangi Jain, Vladimir Kim, **Matheus Gadelha**, Igor Gilitschenski, Zhiqin Chen_
@@ -45,6 +49,7 @@ _Umangi Jain, Vladimir Kim, **Matheus Gadelha**, Igor Gilitschenski, Zhiqin Chen
 :::paper
 ![](fig/superfit_teaser.png)
 [[[CVPR 2026]]]
+Themes: Structured Geometry
 **Residual Primitive Fitting of 3D Shapes with SuperFrusta**
 
 _Aditya Ganeshan, **Matheus Gadelha**, Thibault Groueix, Zhiqin Chen, Siddhartha Chaudhuri, Vladimir Kim, Wang Yifan, Daniel Ritchie_
@@ -56,6 +61,7 @@ _Aditya Ganeshan, **Matheus Gadelha**, Thibault Groueix, Zhiqin Chen, Siddhartha
 :::paper
 ![](fig/scratchpad.png)
 [[[CVPR 2026]]]
+Themes: Image Generation & Editing
 **3D Space as a Scratchpad for Editable Text-to-Image Generation**
 
 _Oindrila Saha, Vojtech Krs, Radomir Mech, Subhransu Maji, **Matheus Gadelha**`*`, Kevin Blackburn-Matzen`*`_
@@ -67,6 +73,7 @@ _Oindrila Saha, Vojtech Krs, Radomir Mech, Subhransu Maji, **Matheus Gadelha**`*
 :::paper
 ![](fig/meshsplatting.gif)
 [[[CVPR 2026]]]
+Themes: Rendering & Relighting, 3D Reconstruction
 **MeshSplatting: Differentiable Rendering with Opaque Meshes**
 
 _Jan Held, Sanghyun Son, Renaud Vandeghen, Daniel Rebain, **Matheus Gadelha**, Yi Zhou, Anthony Cioppa, Ming C. Lin, Marc Van Droogenbroeck, Andrea Tagliasacchi_
@@ -78,6 +85,7 @@ _Jan Held, Sanghyun Son, Renaud Vandeghen, Daniel Rebain, **Matheus Gadelha**, Y
 :::paper
 ![](fig/sigmagen.gif)
 [[[ICLR 2026]]]
+Themes: Image Generation & Editing
 **SIGMA-Gen: Structure and Identity Guided Multi-subject Assembly for Image Generation**
 
 _Oindrila Saha, Vojtech Krs, Radomir Mech, Subhransu Maji, Kevin Blackburn-Matzen`*`, **Matheus Gadelha**`*`_
@@ -89,6 +97,7 @@ _Oindrila Saha, Vojtech Krs, Radomir Mech, Subhransu Maji, Kevin Blackburn-Matze
 :::paper
 ![](fig/stc_teaset.png)
 [[[3DV 2026]]]
+Themes: 3D Reconstruction, Structured Geometry
 **Seeing Through Clutter: Structured 3D Scene Reconstruction via Iterative Object Removal**
 
 _Rio Aguina-Kang, Kevin Blackburn-Matzen, Thibault Groueix, Vladimir Kim, **Matheus Gadelha**_
@@ -99,6 +108,7 @@ _Rio Aguina-Kang, Kevin Blackburn-Matzen, Thibault Groueix, Vladimir Kim, **Math
 :::paper
 ![](fig/depthscape.jpg)
 [[[ACM DIS 2026]]]
+Themes: 3D Authoring
 **DepthScape: Authoring 2.5D Designs via Depth Estimation, Semantic Understanding, and Geometry Extraction**
 
 _Xia Su, Cuong Nguyen, **Matheus Gadelha**, Jon E. Froehlich_
@@ -109,6 +119,7 @@ _Xia Su, Cuong Nguyen, **Matheus Gadelha**, Jon E. Froehlich_
 :::paper
 ![](fig/innout.gif)
 [[[NeurIPS 2025]]]
+Themes: Video Generation, Camera & Motion
 **Frame In-N-Out: Unbounded Controllable Image-to-Video Generation**
 
 _Boyang Wang, Xuweiyi Chen, **Matheus Gadelha**, Zezhou Cheng_
@@ -120,6 +131,7 @@ _Boyang Wang, Xuweiyi Chen, **Matheus Gadelha**, Zezhou Cheng_
 :::paper
 ![](fig/hierarchical_diffusion.png)
 [[[ICCV 2025]]]
+Themes: Image Generation & Editing
 **Reusing Computation in Text‑to‑Image Diffusion for Efficient Generation of Image Sets**
 
 _Dale Decatur, Thibault Groueix, Yifan Wang, Rana Hanocka, Vova Kim, **Matheus Gadelha**_
@@ -131,6 +143,7 @@ _Dale Decatur, Thibault Groueix, Yifan Wang, Rana Hanocka, Vova Kim, **Matheus G
 :::paper
 ![](fig/dmeshpp.png)
 [[[ICCV 2025]]]
+Themes: Structured Geometry, 3D Reconstruction
 **DMesh++: An Efficient Differentiable Mesh for Complex Shapes**
 
 _Sanghyun Son, **Matheus Gadelha**, Yang Zhou, Matthew Fisher, Zexiang Xu, Ming C. Lin, Yi Zhou_
@@ -142,6 +155,7 @@ _Sanghyun Son, **Matheus Gadelha**, Yang Zhou, Matthew Fisher, Zexiang Xu, Ming 
 :::paper
 ![](fig/teaser_3dfixup.gif)
 [[[SIGGRAPH 2025]]]
+Themes: Image Generation & Editing
 **3D-Fixup: Advancing Photo Editing with 3D Priors**
 
 _Yen-Chi Cheng, Krishna Kumar Singh, Jae Shin Yoon, Alex Schwing, Liangyan Gui, **Matheus Gadelha**, Paul Guerrero, Nanxuan Zhao_
@@ -153,6 +167,7 @@ _Yen-Chi Cheng, Krishna Kumar Singh, Jae Shin Yoon, Alex Schwing, Liangyan Gui, 
 :::paper
 ![](fig/precisecam.png)
 [[[CVPR 2025]]]
+Themes: Image Generation & Editing, Camera & Motion
 **PreciseCam: Precise Camera Control for Text-to-Image Generation**
 
 _Edurne Bernal-Berdun, Ana Serrano, Belen Masia, **Matheus Gadelha**, Yannick Hold-Geoffroy, Xin Sun, Diego Gutierrez_
@@ -165,6 +180,7 @@ _Edurne Bernal-Berdun, Ana Serrano, Belen Masia, **Matheus Gadelha**, Yannick Ho
 :::paper
 ![](fig/motionmodes.gif)
 [[[CVPR 2025]]]
+Themes: Camera & Motion, Video Generation
 **Motion Modes: What Could Happen Next?**
 
 _Karran Pandey, **Matheus Gadelha**, Yannick Hold-Geoffroy, Karan Singh, Niloy J. Mitra, Paul Guerrero_
@@ -176,6 +192,7 @@ _Karran Pandey, **Matheus Gadelha**, Yannick Hold-Geoffroy, Karan Singh, Niloy J
 :::paper
 ![](fig/instant3dit.png)
 [[[CVPR 2025]]]
+Themes: 3D Authoring
 **Instant3dit: Multiview Inpainting for Fast Editing of 3D Objects**
 
 _Amir Barda, **Matheus Gadelha**, Vladimir Kim, Noam Aigerman, Amit Haim Bermano, Thibault Groueix_
@@ -188,6 +205,7 @@ _Amir Barda, **Matheus Gadelha**, Vladimir Kim, Noam Aigerman, Amit Haim Bermano
 :::paper
 ![](fig/mesh_refinement.png)
 [[[SIGGRAPH Asia 2024]]]
+Themes: 3D Authoring
 **Text-guided Controllable Mesh Refinement for Interactive 3D Modeling**
 
 _Yun-Chun Chen, Selena Ling, Zhiqin Chen, Vladimir G. Kim, **Matheus Gadelha**, Alec Jacobson_
@@ -199,6 +217,7 @@ _Yun-Chun Chen, Selena Ling, Zhiqin Chen, Vladimir G. Kim, **Matheus Gadelha**, 
 :::paper
 ![](fig/dmesh_teaser.gif)
 [[[NeurIPS 2024]]]
+Themes: Structured Geometry, 3D Reconstruction
 **DMesh: A Differentiable Representation for General Meshes**
 
 _Sanghyun Son, **Matheus Gadelha**, Yang Zhou, Zexiang Xu, Ming C. Lin, Yi Zhou_
@@ -211,6 +230,7 @@ _Sanghyun Son, **Matheus Gadelha**, Yang Zhou, Zexiang Xu, Ming C. Lin, Yi Zhou_
 ![ ](fig/gem3d.gif )
 [[[SIGGRAPH 2024]]]
 
+Themes: 3D Shape Generation, Structured Geometry
 **GEM3D: Generative Medial Abstractions for 3D Shape Synthesis**
 
 _Dmitry Petrov, Pradyumn Goyal, Vikas Thamizharasan, Vova Kim, **Matheus Gadelha**, Melinos Averkiou, Siddhartha Chaudhuri, Evangelos Kalogerakis_
@@ -223,6 +243,7 @@ _Dmitry Petrov, Pradyumn Goyal, Vikas Thamizharasan, Vova Kim, **Matheus Gadelha
 ![ ](fig/c3dw.png )
 [[[CVPR 2024]]]
 
+Themes: Image Generation & Editing, Camera & Motion, Rendering & Relighting
 **Learning Continuous 3D Words for Text-to-Image Generation**
 
 _Ta-Ying Cheng, **Matheus Gadelha**, Thibault Groueix, Matthew Fisher, Radomir Mech, Andrew Markham, Niki Trigoni_
@@ -235,6 +256,7 @@ _Ta-Ying Cheng, **Matheus Gadelha**, Thibault Groueix, Matthew Fisher, Radomir M
 ![ ](fig/sunflower-gif.gif )
 [[[CVPR 2024]]]
 
+Themes: Image Generation & Editing
 **Diffusion Handles: Enabling 3D Edits for Diffusion Models by Lifting Activations to 3D**
 
 _Karran Pandey, Paul Guerrero, **Matheus Gadelha**, Yannick Hold-Geoffroy, Karan Singh, Niloy Mitra_
@@ -247,6 +269,7 @@ _Karran Pandey, Paul Guerrero, **Matheus Gadelha**, Yannick Hold-Geoffroy, Karan
 ![ ](fig/genren.gif )
 [[[CVPR 2024]]]
 
+Themes: Video Generation, Rendering & Relighting
 **Generative Rendering: Controllable 4D-Guided Video Generation with 2D Diffusion Models**
 
 _Shengqu Cai, Duygu Ceylan, **Matheus Gadelha**, Chun-Hao Huang, Tuanfeng Y. Wang, Gordon Wetzstein_
@@ -259,6 +282,7 @@ _Shengqu Cai, Duygu Ceylan, **Matheus Gadelha**, Chun-Hao Huang, Tuanfeng Y. Wan
 ![ ](fig/3dminer.png )
 [[[ICCV 2023]]]
 
+Themes: 3D Reconstruction
 **3DMiner: Discovering Shapes from Large-Scale Unannotated Image Datasets**
 
 _Ta-Ying Cheng, **Matheus Gadelha**, Soren Pirk, Thibault Groueix, Radomir Mech, Andrew Markham, Niki Trigoni_
@@ -271,6 +295,7 @@ _Ta-Ying Cheng, **Matheus Gadelha**, Soren Pirk, Thibault Groueix, Radomir Mech,
 ![ ](fig/anise.png )
 [[[TVCG]]]
 
+Themes: 3D Reconstruction, Structured Geometry
 **ANISE: Assembly-based Neural Implicit Surface rEconstruction**
 
 _Dmitry Petrov, **Matheus Gadelha**, Radomir Mech, Evangelos Kalogerakis_
@@ -284,6 +309,7 @@ _Dmitry Petrov, **Matheus Gadelha**, Radomir Mech, Evangelos Kalogerakis_
 ![ ](fig/turntables.png )
 [[[ICCV 2023 Workshop]]]
 
+Themes: Camera & Motion
 **Accidental Turntables: Learning 3D Pose by Watching Objects Turn**
 
 _Zezhou Cheng, **Matheus Gadelha**, Subhransu Maji_
@@ -297,6 +323,7 @@ _Zezhou Cheng, **Matheus Gadelha**, Subhransu Maji_
 ![ ](fig/recovdetail.png )
 [[[ECCV 2022 Workshop]]]
 
+Themes: 3D Reconstruction
 **Recovering Detail in 3D Shapes Using Disparity Maps**
 
 _Marissa Ramirez de Chanlatte, **Matheus Gadelha**, Thibault Groueix, Radomir Mech_
@@ -309,6 +336,7 @@ _Marissa Ramirez de Chanlatte, **Matheus Gadelha**, Thibault Groueix, Radomir Me
 ![ ](fig/surfit.png )
 [[[SGP 2022]]]
 
+Themes: Point Cloud Learning, Structured Geometry
 **PrimFit: Learning to Fit Primitives Improves Few Shot Learning on Point Clouds**
 
 _Gopal Sharma, Bidya Dash, **Matheus Gadelha**, Aruni RoyChowdhury, Marios Loizou, Evangelos Kalogerakis, Liangliang Cao, Erik Learned-Miller, Rui Wang and Subhransu Maji_
@@ -321,6 +349,7 @@ _Gopal Sharma, Bidya Dash, **Matheus Gadelha**, Aruni RoyChowdhury, Marios Loizo
 ![ ](fig/planar_recon.png )
 [[[CVPR 2022]]]
 
+Themes: 3D Reconstruction, Structured Geometry
 **PlanarRecon: Real-time 3D Plane Detection and Reconstruction from Posed Monocular Videos**
 
 _Yiming Xie, **Matheus Gadelha**, Fengting Yang, Xiaowei Zhou, Huaizu Jiang_
@@ -334,6 +363,7 @@ _Yiming Xie, **Matheus Gadelha**, Fengting Yang, Xiaowei Zhou, Huaizu Jiang_
 ![ ](fig/tmm_paper.png )
 [[[IEEE AIVR 2021]]]
 
+Themes: Camera & Motion
 **Trace Match & Merge: Long-TermField-Of-View Prediction for AR Applications**
 
 _Adam Viola`*`, Sahil Sharma`*`,Pankaj Bishnoi`*`, **Matheus Gadelha**, Stefano Petrangeli, Haoliang Wang, Viswanathan Swaminathan_
@@ -348,6 +378,7 @@ _Adam Viola`*`, Sahil Sharma`*`,Pankaj Bishnoi`*`, **Matheus Gadelha**, Stefano 
 ![ ](fig/prgan_journal.png )
 [[[IJCV 2020]]]
 
+Themes: 3D Shape Generation, 3D Reconstruction
 **Inferring 3D Shapes from Image Collections using Adversarial Networks**
 
 _**Matheus Gadelha**, Aartika Rai, Rui Wang, Subhransu Maji_
@@ -360,6 +391,7 @@ _**Matheus Gadelha**, Aartika Rai, Rui Wang, Subhransu Maji_
 ![ ](fig/acd.png )
 [[[ECCV 2020]]]
 
+Themes: Point Cloud Learning, Structured Geometry
 **Label-Efficient Learning on Point Clouds using Approximate Convex Decompositions**
 
 _**Matheus Gadelha**`*`, Aruni RoyChowdhury`*`, Gopal Sharma, Evangelos Kalogerakis, Liangliang Cao, Erik Learned-Miller, Rui Wang, Subhransu Maji_
@@ -372,6 +404,7 @@ _**Matheus Gadelha**`*`, Aruni RoyChowdhury`*`, Gopal Sharma, Evangelos Kalogera
 :::paper
 ![ ](fig/dmp_snapshot.png )
 [[[arXiv]]]
+Themes: Neural Priors, 3D Reconstruction, Point Cloud Learning
 **Deep Manifold Prior**
 
 _**Matheus Gadelha**, Rui Wang, Subhransu Maji_
@@ -387,6 +420,7 @@ _**Matheus Gadelha**, Rui Wang, Subhransu Maji_
 ![ ](shapehandles/fig/snapshot.png )
 [[[CVPR 2020]]]
 
+Themes: 3D Shape Generation, 3D Authoring, Structured Geometry
 **Learning Generative Models of Shape Handles**
 
 _**Matheus Gadelha**, Giorgio Gori, Duygu Ceylan, Radomir Mech, Nathan Carr, Tamy Boubekeur, Rui Wang, Subhransu Maji_
@@ -400,6 +434,7 @@ _**Matheus Gadelha**, Giorgio Gori, Duygu Ceylan, Radomir Mech, Nathan Carr, Tam
 ![ ](shaperec/fig/abstract.png )
 [[[ICCV 2019]]]
 
+Themes: 3D Reconstruction, Neural Priors
 **Shape Reconstruction with Differentiable Projections and Deep Priors**
 
 _**Matheus Gadelha**, Rui Wang, Subhransu Maji_
@@ -414,6 +449,7 @@ _**Matheus Gadelha**, Rui Wang, Subhransu Maji_
 ![ ](fig/bayesdip.png )
 [[[CVPR 2019]]]
 
+Themes: Neural Priors
 **A Bayesian Perspective on the Deep Image Prior**
 
 _Zezhou Cheng, **Matheus Gadelha**, Subhransu Maji, Daniel Sheldon_
@@ -427,6 +463,7 @@ _Zezhou Cheng, **Matheus Gadelha**, Subhransu Maji, Daniel Sheldon_
 ![ ](fig/3dsc.png)
 [[[ECCV 2018 - 3DRMS Workshop]]]
 
+Themes: Point Cloud Learning
 **A Deeper Look at 3D Shape Classifiers**
 
 _Jong-Chyi Su, **Matheus Gadelha**, Rui Wang, Subhransu Maji_
@@ -442,6 +479,7 @@ _Jong-Chyi Su, **Matheus Gadelha**, Rui Wang, Subhransu Maji_
 ![ ](mrt/fig/smallabs.png )
 [[[ECCV 2018]]]
 
+Themes: Point Cloud Learning, 3D Reconstruction
 **Multiresolution Tree Networks for Point Cloud Processing**
 
 _**Matheus Gadelha**, Rui Wang, Subhransu Maji_
@@ -454,6 +492,7 @@ _**Matheus Gadelha**, Rui Wang, Subhransu Maji_
 ![ ](prgan/fig/overview.png )
 [[[3DV 2017]]]
 
+Themes: 3D Shape Generation, 3D Reconstruction
 **Unsupervised 3D Shape Induction from 2D Views of Multiple Objects**
 
 _**Matheus Gadelha**, Subhransu Maji, Rui Wang_
@@ -466,6 +505,7 @@ _**Matheus Gadelha**, Subhransu Maji, Rui Wang_
 ![ ](fig/sketch.png )
 [[[3DV 2017]]]
 
+Themes: 3D Reconstruction, 3D Authoring
 **3D Shape Reconstruction from Sketches via Multi-view Convolutional Networks**
 
 _Zhaoliang Lun, **Matheus Gadelha**, Evangelos Kalogerakis, Subhransu Maji, Rui Wang_
@@ -479,6 +519,7 @@ _Zhaoliang Lun, **Matheus Gadelha**, Evangelos Kalogerakis, Subhransu Maji, Rui 
 ![ ](sppc/fig/airplanes_sorting_new2.png )
 [[[BMVC 2017]]]
 
+Themes: 3D Shape Generation, Point Cloud Learning
 **Shape Generation using Spatially Partitioned Point Clouds**
 
 _**Matheus Gadelha**, Subhransu Maji, Rui Wang_

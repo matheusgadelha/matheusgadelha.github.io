@@ -70,6 +70,7 @@ Each section uses a simple custom block syntax parsed by `compile_page.py`.
 :::paper
 ![](fig/thumbnail.png)
 [[[Conference Year]]]
+Themes: 3D Reconstruction, Structured Geometry
 **Paper Title**
 
 _Author One, **Matheus Gadelha**, Author Three_
@@ -80,8 +81,9 @@ _Author One, **Matheus Gadelha**, Author Three_
 ```
 
 - `[[[...]]]` becomes the article `<header>` (conference/venue label).
-- `[[Pre-print](...)]` renders as a PDF icon link in the footer.
-- `[[Project Page](...)]` renders as a globe icon link in the footer.
+- `Themes:` is optional. Use a comma-separated list and match existing theme names when possible. The site displays the tags on each paper and builds the theme filter from the tags in use. Untagged papers still appear under **All themes**.
+- `[[Pre-print](...)]` adds a PDF link to the paper card.
+- `[[Project Page](...)]` adds a project-page link to the paper card.
 - Either link is optional — omit the line if there is no pre-print or no project page yet.
 - The thumbnail is an `![](fig/...)` image. **Bold your name** with `**Matheus Gadelha**`.
 - Papers are displayed in the order they appear in the file (most recent first by convention).

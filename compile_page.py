@@ -1,9 +1,10 @@
-import markdown
-from typing import List
-import os
 import argparse
-
+import os
 import re
+from html import escape
+from typing import List
+
+import markdown
 
 
 def parse_experience(experience_md: str) -> List[str]:
@@ -94,6 +95,17 @@ def parse_papers(papers_md: str) -> List[str]:
     papers = []
 
     for match in matches:
+        # Optional comma-separated themes; preserve their order and remove duplicates.
+        theme_pattern = r"^[ \t]*Themes:[ \t]*(.*)$"
+        theme_lines = re.findall(theme_pattern, match, re.MULTILINE)
+        names = (item.strip() for line in theme_lines for item in line.split(","))
+        themes = dict.fromkeys(filter(None, names))
+        match = re.sub(theme_pattern, "", match, flags=re.MULTILINE)
+        theme_tags = ""
+        if themes:
+            items = "".join(f"<li>{escape(name)}</li>" for name in themes)
+            theme_tags = f'<ul class="paper-themes" role="list" aria-label="Research themes">{items}</ul>'
+
         # select venue by finding [[[venue]]] in match and then remove it
         venue_pattern = r"\[\[\[(.*?)\]\]\]"
         venue_match = re.search(venue_pattern, match)
@@ -129,6 +141,12 @@ def parse_papers(papers_md: str) -> List[str]:
         md = re.sub(r"<img", "<img class='float-left'", md)
         md = re.sub(r"<video", "<video class='float-left'", md)
 
+        # Keep all text and tags together beside the leading thumbnail.
+        media = re.match(r"(<p>\s*<img\b[^>]*>\s*</p>|<video\b.*?</video>)\s*", md, re.DOTALL)
+        card_content = f'<div class="paper-copy">{md[media.end():] if media else md}\n{theme_tags}</div>'
+        if media:
+            card_content = f'<div class="paper-media">{media.group(1)}</div>\n{card_content}'
+
         header_tag = (
             f'<header class="card-header"><span class="venue">{venue_name}</span>'
             f'<span class="card-links">{preprint_tag} &nbsp;&nbsp;&nbsp; {project_tag}</span></header>'
@@ -140,7 +158,7 @@ def parse_papers(papers_md: str) -> List[str]:
         md = (
             f'<article class="paper-card">\n'
             f"{header_tag}\n"
-            f'<div class="card-body">\n{md}\n</div>\n'
+            f'<div class="card-body">\n{card_content}\n</div>\n'
             f"</article>\n\n"
         )
 
