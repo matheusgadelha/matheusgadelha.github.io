@@ -1,4 +1,28 @@
 :::paper
+<video autoplay loop muted playsinline poster="fig/motif_thumbnail.jpg" aria-label="Three subjects performing different motions in a desert"><source src="fig/motif_thumbnail.mp4" type="video/mp4"></video>
+[[[arXiv 2026]]]
+Themes: Video Generation, Camera & Motion
+**MoTIF: Motion, Trajectory, and Identity Factorization for Multi-Subject Video Generation**
+
+_Agneet Chatterjee, Chitta Baral, Yezhou Yang, Radomír Měch, Kevin Blackburn-Matzen, **Matheus Gadelha**, Oindrila Saha_
+
+[[Pre-print](https://arxiv.org/abs/2612.10066)]
+[[Project Page](https://motif-video.github.io/)]
+:::
+
+:::paper
+<video autoplay loop muted playsinline poster="fig/codecopsd_thumbnail.jpg" aria-label="An airplane towing a CodecOPSD banner above a runner on a beach"><source src="fig/codecopsd_thumbnail.mp4" type="video/mp4"></video>
+[[[arXiv 2026]]]
+Themes: Video Generation, Image Generation & Editing
+**On-Policy Codec Distillation for Efficient All-in-One Video Generation**
+
+_Boyang Wang, Kevin Blackburn-Matzen, Oindrila Saha, **Matheus Gadelha**`†`, Zezhou Cheng`†`_
+
+[[Pre-print](https://arxiv.org/abs/2611.31184)]
+[[Project Page](https://kiteretsu77.github.io/CodecOPSD_website/)]
+:::
+
+:::paper
 ![](fig/vips_bear.gif)
 [[[SIGGRAPH Asia 2026]]]
 Themes: 3D Authoring, Camera & Motion
