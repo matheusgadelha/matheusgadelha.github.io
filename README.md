@@ -44,7 +44,7 @@ content/
   template.html     # HTML shell with {placeholders} for each section
   presentation.md   # Bio / intro text (plain Markdown)
   papers.md         # Publications list
-  interns.md        # Mentored students list
+  interns.md        # Student collaborators and research interns
   techtransfer.md   # Shipped software / tech transfer items
   experience.md     # Professional experience
   service.md        # Academic service (reviewing, etc.)
@@ -102,7 +102,7 @@ The build script automatically adds the `float-left` CSS class to both `<img>` a
 
 ---
 
-### Interns — `content/interns.md`
+### Student Collaborators & Interns — `content/interns.md`
 
 ```
 :::intern
@@ -111,6 +111,7 @@ now at Destination (optional)
 :::
 ```
 
+- When no verified homepage is available, use `**Name**, University Name` instead of a link.
 - The `now at` line is optional. It renders as small text below the name.
 - Entries are laid out in three columns automatically.
 

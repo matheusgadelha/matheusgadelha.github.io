@@ -1,4 +1,35 @@
 :::intern
+[Agneet Chatterjee](https://agneetchatterjee.com/), Arizona State University
+:::
+
+:::intern
+[Honglin Chen](https://honglin-c.github.io/), Columbia University
+now at [Waymo](https://waymo.com/)
+:::
+
+:::intern
+[Boyang Wang](https://kiteretsu77.github.io/BoyangWang/), University of Virginia
+:::
+
+:::intern
+[Yiwen Chen](https://yiwenchen1999.github.io/), Northeastern University
+:::
+
+:::intern
+[Frédéric Fortier-Chouinard](https://lefreud.github.io/), Université Laval
+:::
+
+:::intern
+[Jan Held](https://www.janheld.com/), University of Liège and Simon Fraser University
+now at [Spaitial AI](https://www.spaitial.ai/)
+:::
+
+:::intern
+[Xia Su](https://xiasu.github.io/), University of Washington
+now at Google
+:::
+
+:::intern
 [Umangi Jain](https://umangi-jain.github.io/), University of Toronto
 :::
 
@@ -68,4 +99,8 @@ now at Adobe Firefly Foundry
 :::intern
 [Marissa Ramirez de Chanlatte](https://marissachanlatte.github.io/), UC Berkeley
 now at Playground Global
+:::
+
+:::intern
+[Yiming Xie](https://ymingxie.github.io/), Northeastern University and Zhejiang University
 :::
